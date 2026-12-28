@@ -1,3 +1,9 @@
+> [!WARNING]
+> **This repository is archived and no longer maintained.**
+> This client is not supported anymore and does not follow the current versions of the Netim API. Do not use it for new integrations.
+>
+> Call the Netim API directly over HTTPS, with the addresses, credentials and examples (cURL, PHP, Python, JavaScript) given in the Netim API documentation. For any question, contact Netim support: https://support.netim.com
+
 ## Description
 This client is designed to communicate with the netim SOAP API.
 It can be integrated into all your PHP projects.
